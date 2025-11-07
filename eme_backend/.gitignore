@@ -1,10 +1,16 @@
-# Python
-__pycache__/
-*.pyc
-.env
+# In eme_backend/
+
+# Venv
 venv/
 .venv/
 
-# OS
+# Environment File - CRITICAL
+.env 
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Operating System files
 .DS_Store
 Thumbs.db

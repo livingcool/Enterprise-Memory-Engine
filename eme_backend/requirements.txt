@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+supabase
+sentence-transformers
+faster-whisper
+ollama
+python-dotenv
+celery
+redis
